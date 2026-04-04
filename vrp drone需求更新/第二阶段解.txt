@@ -1,0 +1,37 @@
+solution center=-1
+objectiveFunctionValue=75.96183482685157
+truckRep=[67, 68, 69, 70, 75, 76, 7]
+droneRep=[(TakeOff: 67, DeliveryNodes: [80], Landing: 76)]
+
+solution center=65
+objectiveFunctionValue=80.39649289338172
+truckRep=[59, 60, 62, 56]
+droneRep=[(TakeOff: 60, DeliveryNodes: [61], Landing: 62)]
+
+solution center=36
+objectiveFunctionValue=51.01866951919376
+truckRep=[88, 90, 86, 78]
+droneRep=[(TakeOff: 88, DeliveryNodes: [87], Landing: 90), (TakeOff: 90, DeliveryNodes: [89], Landing: 86)]
+
+solution center=37
+objectiveFunctionValue=81.16264270785709
+truckRep=[85, 96, 94]
+droneRep=[(TakeOff: 85, DeliveryNodes: [91], Landing: 96)]
+
+solution center=8
+objectiveFunctionValue=102.8509721747828
+truckRep=[1, 74, 71, 73, 72, 79, 81, 82]
+droneRep=[(TakeOff: 1, DeliveryNodes: [77], Landing: 79)]
+
+solution center=26
+objectiveFunctionValue=125.38059999999999
+truckRep=[83, 84]
+droneRep=[]
+
+solution center=43
+objectiveFunctionValue=101.66169715549206
+truckRep=[42, 92, 95, 93, 46]
+droneRep=[(TakeOff: 93, DeliveryNodes: [51], Landing: 46), (TakeOff: 42, DeliveryNodes: [45], Landing: 92)]
+
+{1=303.2764, 67=286.4092, 68=302.0952, 69=319.7756, 70=345.1528, 7=499.92280000000005, 71=356.0828, 72=388.17, 73=372.682, 74=335.5428, 75=362.24760000000003, 76=414.98240000000004, 77=334.4603495730453, 78=417.8681280608369, 79=461.072, 80=317.1090786148126, 81=474.4012, 82=506.49, 83=509.3631393, 84=549.5459393000001, 85=431.78996759999995, 86=394.1994955216119, 87=373.51434893089163, 88=336.3753207, 89=382.72412740182216, 90=368.2745207, 91=480.3673384314284, 92=520.636, 93=598.9872696288459, 94=539.8659675999999, 95=544.4728696288458, 96=522.4351675999999, 42=470.6852, 45=499.983425676601, 46=644.4464696288459, 51=632.9186455253058, 56=628.032228268251, 59=443.9513845, 60=477.9445845, 61=501.7346051986577, 62=518.9745845}
+Object Function Value  = 443.1454379607269 minutes

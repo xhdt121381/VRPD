@@ -1,0 +1,81 @@
+Truck Representation, Tour 0
+48, 57, 46, 47, 42, 41, 50, 45, 
+Drone Representation, Tour 0
+(TakeOff: 47, DeliveryNodes: [44], Landing: 42), (TakeOff: 48, DeliveryNodes: [43], Landing: 57), (TakeOff: 57, DeliveryNodes: [53], Landing: 46), (TakeOff: 46, DeliveryNodes: [40], Landing: 47), 
+Truck Representation, Tour 1
+9, 8, 2, 10, 4, 11, 14, 16, 15, 13, 12, 7, 0, 6, 
+Drone Representation, Tour 1
+(TakeOff: 2, DeliveryNodes: [5], Landing: 6), 
+Truck Representation, Tour 2
+3, 1, 18, 17, 23, 22, 19, 35, 
+Drone Representation, Tour 2
+(TakeOff: 19, DeliveryNodes: [34], Landing: 35), (TakeOff: 3, DeliveryNodes: [20], Landing: 17), (TakeOff: 17, DeliveryNodes: [21], Landing: 23), 
+Truck Representation, Tour 3
+37, 38, 49, 52, 51, 36, 
+Drone Representation, Tour 3
+(TakeOff: 52, DeliveryNodes: [39], Landing: 51), (TakeOff: 37, DeliveryNodes: [33], Landing: 38), 
+Truck Representation, Tour 4
+56, 54, 65, 64, 60, 61, 55, 
+Drone Representation, Tour 4
+(TakeOff: 64, DeliveryNodes: [59], Landing: 60), (TakeOff: 56, DeliveryNodes: [63], Landing: 54), (TakeOff: 54, DeliveryNodes: [62], Landing: 65), (TakeOff: 65, DeliveryNodes: [58], Landing: 64), 
+Truck Representation, Tour 5
+27, 26, 31, 30, 29, 25, 
+Drone Representation, Tour 5
+(TakeOff: 30, DeliveryNodes: [32], Landing: 29), (TakeOff: 27, DeliveryNodes: [24], Landing: 26), (TakeOff: 26, DeliveryNodes: [28], Landing: 31), 
+{0=301.8192, 1=30.8888, 2=40.7008, 3=14.056799999999999, 4=89.40079999999999, 5=80.88455742365173, 6=386.6048, 7=279.682, 8=16.606399999999997, 9=7.4807999999999995, 10=71.3736, 11=127.03479999999999, 12=227.2808, 13=208.374, 14=151.4124, 15=193.8472, 16=169.628, 17=87.15360000000001, 18=67.4368, 19=210.58932070740948, 20=60.80396821407638, 21=107.14395508741029, 22=157.78012070740948, 23=106.99640000000001, 24=82.91920605689523, 25=422.7351392863952, 26=89.5256, 27=62.5068, 28=119.0907799876075, 29=247.14073928639522, 30=169.99793928639522, 31=140.9043392863952, 32=204.80747282264318, 33=79.84737498007675, 34=229.06136438821608, 35=261.26012070740944, 36=323.6267676192482, 37=61.087199999999996, 38=101.1368, 39=204.1730819785362, 40=221.16437422096016, 41=326.812, 42=305.3408, 43=146.67624414823837, 44=271.8925404395769, 45=468.6008, 46=202.40800000000002, 47=249.6468, 48=122.6736, 49=169.594, 50=451.55039999999997, 51=215.8916, 52=188.9556, 53=194.413694367388, 54=191.64200000000002, 55=446.4951256515832, 56=165.34560000000002, 57=153.3236, 58=251.986892798318, 59=271.7024595530131, 60=302.65912565158317, 61=336.7075256515832, 62=221.2774826758816, 63=181.50968244965762, 64=256.42978451155875, 65=221.18440000000004}
+Object Function Cluster 0 = 259.54190443134695 minutes
+Object Function Cluster 1 = 156.80867716157678 minutes
+Object Function Cluster 2 = 121.19738634653919 minutes
+Object Function Cluster 3 = 168.03905307223263 minutes
+Object Function Cluster 4 = 258.8127344493799 minutes
+Object Function Cluster 5 = 171.06977955696965 minutes
+Object Function Value  = 189.85886030220476 minutes
+Seed = 12265
+
++1后
+Truck Representation, Tour 0
+49, 58, 47, 48, 43, 42, 51, 46,
+
+Drone Representation, Tour 0
+(TakeOff: 48, DeliveryNodes: [45], Landing: 43),
+(TakeOff: 49, DeliveryNodes: [44], Landing: 58),
+(TakeOff: 58, DeliveryNodes: [54], Landing: 47),
+(TakeOff: 47, DeliveryNodes: [41], Landing: 48),
+
+Truck Representation, Tour 1
+10, 9, 3, 11, 5, 12, 15, 17, 16, 14, 13, 8, 1, 7,
+
+Drone Representation, Tour 1
+(TakeOff: 3, DeliveryNodes: [6], Landing: 7),
+
+Truck Representation, Tour 2
+4, 2, 19, 18, 24, 23, 20, 36,
+
+Drone Representation, Tour 2
+(TakeOff: 20, DeliveryNodes: [35], Landing: 36),
+(TakeOff: 4, DeliveryNodes: [21], Landing: 18),
+(TakeOff: 18, DeliveryNodes: [22], Landing: 24),
+
+Truck Representation, Tour 3
+38, 39, 50, 53, 52, 37,
+
+Drone Representation, Tour 3
+(TakeOff: 53, DeliveryNodes: [40], Landing: 52),
+(TakeOff: 38, DeliveryNodes: [34], Landing: 39),
+
+Truck Representation, Tour 4
+57, 55, 66, 65, 61, 62, 56,
+
+Drone Representation, Tour 4
+(TakeOff: 65, DeliveryNodes: [60], Landing: 61),
+(TakeOff: 57, DeliveryNodes: [64], Landing: 55),
+(TakeOff: 55, DeliveryNodes: [63], Landing: 66),
+(TakeOff: 66, DeliveryNodes: [59], Landing: 65),
+
+Truck Representation, Tour 5
+28, 27, 32, 31, 30, 26,
+
+Drone Representation, Tour 5
+(TakeOff: 31, DeliveryNodes: [33], Landing: 30),
+(TakeOff: 28, DeliveryNodes: [25], Landing: 27),
+(TakeOff: 27, DeliveryNodes: [29], Landing: 32)
